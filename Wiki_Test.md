@@ -1,3 +1,3 @@
 # Test Wiki
 
-- **Arkitektur** (_Arkitekt_)
+- **Arkitektur** [(_Arkitekt_)](https://github.com/simonljohannesson/mandatory-git-lab-ii1302/wiki/Arkitekt)
